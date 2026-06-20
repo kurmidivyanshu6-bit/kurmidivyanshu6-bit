@@ -1,0 +1,54 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #632c2c, #663d38);
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.container, .login-box, .calc-box {
+  margin-top: 100px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 16px;
+  background-color: #00f708;
+  color: rgb(2, 1, 1);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #6f9771;
+}
+
+.login-box, .calc-box {
+  width: 300px;
+  margin: auto;
+  padding: 20px;
+  background: rgb(120, 214, 214);
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+}
+
+h2{
+    text-align: center;
+    color: #74ebd5;
+}
+
+h3{
+    text-align: center;
+    color: #74ebd5;
+}
+
+h1{
+    color: #74ebd5;
+}
+
+p{
+    color: #74ebd5;
+}
+
